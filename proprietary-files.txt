@@ -68,6 +68,14 @@ vendor/firmware/adsp_dtb.mdt
 # Audio firmware
 vendor/firmware/aw883xx_acf.bin
 
+# Bootloader (Odin2Portal)
+./xbl_s.melf:odm/etc/firmware/mdss_dsi_icna3512_dsc_cmd/xbl.img|0b22fdd44da9d2c642d9108525365f1ee2d51e1f
+./xbl_config.elf:odm/etc/firmware/mdss_dsi_icna3512_dsc_cmd/xbl_config.img|06eac57db10162b01c85821df88534b6b80c0a26
+
+# Bootloader (Odin2PortalE) - from Odin2P.20261022.114418
+./xbl_s.melf:odm/etc/firmware/mdss_dsi_vtdr6130_dsc_cmd/xbl.img|62abe157c45042e6cec4ff4249e7fd55a2b071e7
+./xbl_config.elf:odm/etc/firmware/mdss_dsi_vtdr6130_dsc_cmd/xbl_config.img|cb0d6d4d66f323be7e894895afdc3d75afa31f5f
+
 # Controller firmware
 vendor/firmware/mcuapp_firmware.bin
 
