@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise, are
-## from Odin2P.20260319.182423
+## from Odin2P.20261022.114418 (Odin2PortalE)
 
 # ADSP firmware
 vendor/firmware/adsp.b00
@@ -68,11 +68,11 @@ vendor/firmware/adsp_dtb.mdt
 # Audio firmware
 vendor/firmware/aw883xx_acf.bin
 
-# Bootloader (Odin2Portal)
+# Bootloader (Odin2Portal) - from Odin2P.20260319.182423
 odm/etc/firmware/mdss_dsi_icna3512_dsc_cmd/xbl.img|0b22fdd44da9d2c642d9108525365f1ee2d51e1f
 odm/etc/firmware/mdss_dsi_icna3512_dsc_cmd/xbl_config.img|06eac57db10162b01c85821df88534b6b80c0a26
 
-# Bootloader (Odin2PortalE) - from Odin2P.20261022.114418
+# Bootloader (Odin2PortalE)
 odm/etc/firmware/mdss_dsi_vtdr6130_dsc_cmd/xbl.img|62abe157c45042e6cec4ff4249e7fd55a2b071e7
 odm/etc/firmware/mdss_dsi_vtdr6130_dsc_cmd/xbl_config.img|cb0d6d4d66f323be7e894895afdc3d75afa31f5f
 
@@ -82,8 +82,8 @@ vendor/firmware/mcuapp_firmware.bin
 # Display calibration data (Odin2Portal) - From Ayaneo Pocket Evo TKQ1.230811.002/8489
 vendor/etc/display/qdcm_calib_data_ar07_7inch_cmd_mode_dsi_panel.json:vendor/etc/display/qdcm_calib_data_icna3512_amoled_panel_with_DSC.json|433b5d6546e6c8a984fdae9db220cf6a2dc2193e|51c490e53e35e07508f96e957aae91b4d0a833bb
 
-# Display calibration data (Odin2PortalE) - From Odin2P.20261022.114418
-vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_cmd_mode_dsi_visionox_1080p_panel_with_DSC.json|51d720e7d1776f2225683c89f3db5a5084ced234
+# Display calibration data (Odin2PortalE)
+vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_cmd_mode_dsi_visionox_1080p_panel_with_DSC.json
 
 # Sensors
 vendor/etc/sensors/config/kailua_icm426xx_0.json
