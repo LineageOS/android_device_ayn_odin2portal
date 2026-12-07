@@ -16,6 +16,24 @@
       "message": "This can be unpinned.",
       "revId": "fbfbd5b0972dd007209bb76c9ae5dbc11b81a3ea",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df23f080_7fdd2233",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-07T23:40:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "01c82df9_1cd68259",
+      "revId": "fbfbd5b0972dd007209bb76c9ae5dbc11b81a3ea",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
